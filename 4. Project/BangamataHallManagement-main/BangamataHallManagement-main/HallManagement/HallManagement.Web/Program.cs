@@ -1,5 +1,4 @@
 using HallManagement.Model.Entities;
-using HallManagement.Model.Entities;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.EntityFrameworkCore;
 using Web.Classes;

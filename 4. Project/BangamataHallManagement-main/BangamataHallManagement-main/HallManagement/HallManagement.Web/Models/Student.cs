@@ -59,6 +59,8 @@ public partial class Student
 
     public int? HallId { get; set; }
 
+    public virtual ICollection<Application> Applications { get; set; } = new List<Application>();
+
     public virtual Batch? Batch { get; set; }
 
     public virtual BloodGroup? BloodGroup { get; set; }
@@ -84,4 +86,6 @@ public partial class Student
     public virtual Section? Section { get; set; }
 
     public virtual Session? Session { get; set; }
+
+    public virtual ICollection<StudentHistory> StudentHistories { get; set; } = new List<StudentHistory>();
 }
